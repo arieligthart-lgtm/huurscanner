@@ -21,11 +21,11 @@
  "fails": {
   "123wonen": 0,
   "bouwinvest": 0,
-  "funda": 975,
-  "huurwoningen": 3,
+  "funda": 976,
+  "huurwoningen": 4,
   "ikwilhuren": 0,
   "kamernet": 0,
-  "pararius": 2,
+  "pararius": 3,
   "vesteda": 0
  },
  "last_run": {},
@@ -758,7 +758,8 @@
    "Kamernet:2421405": 1795733796.9527836,
    "Kamernet:2421600": 1795789532.7139735,
    "Kamernet:2421706": 1795871738.561184,
-   "Kamernet:2421740": 1795899517.2762234
+   "Kamernet:2421740": 1795899517.2762234,
+   "Kamernet:2421860": 1795945169.7244604
   },
   "pararius": {
    "Pararius:/appartement-te-huur/utrecht/0edb54ed/zambesidreef": 1794860523.3592827,
