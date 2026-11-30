@@ -21,11 +21,11 @@
  "fails": {
   "123wonen": 0,
   "bouwinvest": 0,
-  "funda": 978,
+  "funda": 979,
   "huurwoningen": 0,
   "ikwilhuren": 0,
   "kamernet": 0,
-  "pararius": 5,
+  "pararius": 0,
   "vesteda": 0
  },
  "last_run": {},
@@ -89,6 +89,7 @@
    "Huurwoningen.nl:/huren/utrecht/2660836c/rolderdiephof/": 1795702023.638916,
    "Huurwoningen.nl:/huren/utrecht/27eabc90/petemoederslaan/": 1794953319.1052723,
    "Huurwoningen.nl:/huren/utrecht/283bc5dd/camera-obscuradreef/": 1794846454.2844598,
+   "Huurwoningen.nl:/huren/utrecht/289f1abc/nijenoord/": 1796028587.4581046,
    "Huurwoningen.nl:/huren/utrecht/29fc6b0f/jan-haringstraat/": 1795552611.3693752,
    "Huurwoningen.nl:/huren/utrecht/2dbc71d5/t-goylaan/": 1794846454.2844598,
    "Huurwoningen.nl:/huren/utrecht/2e1f4062/willem-dreeslaan/": 1795552611.3693752,
@@ -652,6 +653,7 @@
    "ikwilhuren.nu (MVGM):https://ikwilhuren.nu/object/utrecht-3552as-255-nijenoord-c393255b4acf609fdcb5ef9cf1e3055f/": 1793636656.008374,
    "ikwilhuren.nu (MVGM):https://ikwilhuren.nu/object/utrecht-3552as-315-nijenoord-cebb37f9b13ed5b9fe7c7c0e475da989/": 1793034874.0493696,
    "ikwilhuren.nu (MVGM):https://ikwilhuren.nu/object/utrecht-3552as-319-nijenoord-527cedcc2fab51c752d454da747bb8dd/": 1793283510.6798677,
+   "ikwilhuren.nu (MVGM):https://ikwilhuren.nu/object/utrecht-3552as-361-nijenoord-9dfc42059191e9e0bdc144e9e3832902/": 1796028587.4581046,
    "ikwilhuren.nu (MVGM):https://ikwilhuren.nu/object/utrecht-3552as-79-nijenoord-14c858d952d5069583b499df9d6840cb/": 1795789532.7139735,
    "ikwilhuren.nu (MVGM):https://ikwilhuren.nu/object/utrecht-3552as-93-nijenoord-cf79576428e7f2ebb12e0be8c54de9c9/": 1793283510.6798677,
    "ikwilhuren.nu (MVGM):https://ikwilhuren.nu/object/utrecht-3552tl-10-13-jagerskade-a25ff034a09cdb73676db939bec5ac8f/": 1795789532.7139735,
@@ -670,6 +672,7 @@
    "ikwilhuren.nu (MVGM):https://ikwilhuren.nu/object/utrecht-3573sl-62-haflingerstraat-c17bf88a69e8724374a530b44415676c/": 1795009919.5734584
   },
   "kamernet": {
+   "Kamernet:1763792": 1796028587.4581046,
    "Kamernet:1958769": 1793440630.4807453,
    "Kamernet:2336334": 1793367921.3855124,
    "Kamernet:2377048": 1795479474.8927312,
