@@ -1,14 +1,11 @@
 {
  "addresses": {
   "eelderdiephof59": 1795613516.3559606,
-  "eykmanlaan325": 1794908730.7556381,
   "hermelijnvlinderdijk183": 1795819798.109852,
   "houtrakgracht330": 1795789532.7139735,
   "jagerskade1013": 1795789532.7139735,
   "luxemburgpromenade194": 1795437332.5405765,
   "parijsboulevard131": 1795437332.5405765,
-  "parijsboulevard80": 1794922691.611558,
-  "shakespearehof24": 1795016156.9155433,
   "tgoylaan89c": 1796291750.1960382,
   "twellosebeeklaan168": 1796291750.1960382,
   "vansijpesteijnkade121": 1795819798.109852
@@ -16,11 +13,11 @@
  "fails": {
   "123wonen": 0,
   "bouwinvest": 0,
-  "funda": 985,
-  "huurwoningen": 3,
+  "funda": 986,
+  "huurwoningen": 4,
   "ikwilhuren": 0,
   "kamernet": 0,
-  "pararius": 4,
+  "pararius": 5,
   "vesteda": 0
  },
  "last_run": {},
